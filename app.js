@@ -1,16 +1,15 @@
-const express = require('express');
-const cors = require('cors');
+const express = require("express");
+const cors = require("cors");
+const PORT = 3000;
 
-const port = 3000;
 const app = express();
-
 app.use(cors());
-app.use(express.json());
 
-app.get("/", (req, res) => {
-    res.send("hello from server");
+app.get("/",(req, res) => {
+    res.send("hi from the server");
+
 });
 
-app.listen(port, () => {
-    console.log(`server running on http://localhost:${port}`);
+app.listen(PORT, () => {
+    console.log(`server running on http://localhost:${PORT}`);
 });
