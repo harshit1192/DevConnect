@@ -6,7 +6,7 @@ const app = express();
 app.use(cors());
 
 app.get("/",(req, res) => {
-    res.send("hi from the server");
+    res.send("Hello from the server ");
 
 });
 
